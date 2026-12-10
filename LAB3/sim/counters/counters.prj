@@ -1,0 +1,1 @@
+sv work ../../rtl/counter.sv ../../rtl/counters.sv counters_test.sv
