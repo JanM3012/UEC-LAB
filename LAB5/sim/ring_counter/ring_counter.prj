@@ -1,0 +1,1 @@
+sv work ../../rtl/ring_counter.sv ring_counter_test.sv
